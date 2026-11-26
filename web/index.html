@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoC Wall & Base Crafter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Bar -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-icon">⚔️</div>
+      <div class="brand-title">
+        <span class="gold-text">COC WALL</span> CRAFTER
+      </div>
+    </div>
+    <div class="nav-tabs">
+      <button class="nav-tab active">TEXT CRAFTER</button>
+      <button class="nav-tab" id="quickToggleView">BLUEPRINT VIEW</button>
+    </div>
+    <div class="nav-badges">
+      <span class="badge th-badge" id="thBadge">TH 17</span>
+      <span class="badge wall-badge" id="wallBadge">350 / 350 WALLS</span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    <!-- Village Canvas Viewport -->
+    <div class="viewport-card">
+      <div class="viewport-toolbar">
+        <div class="toolbar-group">
+          <button class="tool-btn active" id="btnViewIso" title="Isometric 3D View">3D ISO</button>
+          <button class="tool-btn" id="btnView2D" title="2D Top-Down Coordinate Grid">2D GRID</button>
+        </div>
+        <div class="toolbar-divider"></div>
+        <div class="toolbar-group">
+          <button class="tool-btn" id="btnZoomIn" title="Zoom In">+</button>
+          <button class="tool-btn" id="btnZoomOut" title="Zoom Out">−</button>
+          <button class="tool-btn" id="btnResetView" title="Reset View">RESET</button>
+        </div>
+        <div class="toolbar-divider"></div>
+        <div class="layer-selector">
+          <button class="layer-pill active" data-layer="all">ALL</button>
+          <button class="layer-pill" data-layer="walls">WALLS ONLY</button>
+          <button class="layer-pill" data-layer="buildings">BUILDINGS ONLY</button>
+        </div>
+        <div class="coords-display" id="coordsHover">Tile: (--, --)</div>
+      </div>
+
+      <!-- Canvas Area -->
+      <div class="canvas-wrapper" id="canvasWrapper">
+        <canvas id="villageCanvas"></canvas>
+      </div>
+
+      <!-- Inspector Banner -->
+      <div class="inspector-banner" id="inspectorBanner">
+        <div class="inspect-item">
+          <span class="inspect-label">HOVERED TILE:</span>
+          <span class="inspect-value" id="hoverTileText">Move cursor over grid</span>
+        </div>
+        <div class="inspect-item">
+          <span class="inspect-label">SELECTION:</span>
+          <span class="inspect-value" id="hoverBuildingText">Empty Land</span>
+        </div>
+        <div class="inspect-item">
+          <span class="inspect-label">WALL BUDGET:</span>
+          <span class="inspect-value gold-text" id="wallStatText">350 / 350 (100% Used)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls Sidebar -->
+    <aside class="sidebar">
+      <!-- Input Text Section -->
+      <div class="control-section">
+        <label class="section-label">INPUT TEXT</label>
+        <div class="input-row">
+          <input type="text" id="inputText" class="clash-input" value="COC" placeholder="Enter text..." maxlength="12">
+          <button id="btnGenerate" class="btn-refresh" title="Re-generate">✨</button>
+        </div>
+      </div>
+
+      <!-- Town Hall Selector -->
+      <div class="control-section">
+        <label class="section-label">TOWN HALL LEVEL</label>
+        <div class="select-wrapper">
+          <select id="selectTH" class="clash-select">
+            <option value="17" selected>Town Hall 17 (350 Walls)</option>
+            <option value="16">Town Hall 16 (325 Walls)</option>
+            <option value="15">Town Hall 15 (325 Walls)</option>
+            <option value="14">Town Hall 14 (325 Walls)</option>
+            <option value="13">Town Hall 13 (300 Walls)</option>
+            <option value="12">Town Hall 12 (300 Walls)</option>
+            <option value="11">Town Hall 11 (300 Walls)</option>
+            <option value="10">Town Hall 10 (275 Walls)</option>
+            <option value="9">Town Hall 9 (250 Walls)</option>
+            <option value="8">Town Hall 8 (225 Walls)</option>
+            <option value="7">Town Hall 7 (175 Walls)</option>
+            <option value="6">Town Hall 6 (125 Walls)</option>
+            <option value="5">Town Hall 5 (100 Walls)</option>
+            <option value="4">Town Hall 4 (75 Walls)</option>
+            <option value="3">Town Hall 3 (50 Walls)</option>
+            <option value="2">Town Hall 2 (25 Walls)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Font Selector & Upload -->
+      <div class="control-section">
+        <label class="section-label">SELECT FONT</label>
+        <div class="select-wrapper">
+          <select id="selectFont" class="clash-select">
+            <option value="Supercell-Magic.ttf" selected>Supercell Magic (Clash)</option>
+            <option value="Impact.ttf">Impact (Heavy Block)</option>
+            <option value="Arial_Black.ttf">Arial Black (Clean)</option>
+          </select>
+        </div>
+        <div class="upload-row">
+          <input type="file" id="fontFileInput" accept=".ttf,.otf" style="display: none;">
+          <button type="button" class="btn-secondary" id="btnUploadFont">📁 Upload Custom Font (.ttf / .otf)</button>
+        </div>
+      </div>
+
+      <!-- Rotation Selector -->
+      <div class="control-section">
+        <label class="section-label">ROTATION</label>
+        <div class="rotation-grid">
+          <button class="rot-btn active" data-angle="45">⭐ +45° (Diagonal)</button>
+          <button class="rot-btn" data-angle="-45">-45° (Diagonal)</button>
+          <button class="rot-btn" data-angle="0">0° (Horizontal)</button>
+          <button class="rot-btn" data-angle="90">90° (Vertical)</button>
+        </div>
+      </div>
+
+      <!-- Premium Builder Layout Info -->
+      <div class="control-section highlight-box">
+        <div class="box-header">
+          <span class="box-title">🏆 PROGRESS BASE LAYOUT</span>
+          <span class="box-status" id="buildingCountStatus">138 Buildings</span>
+        </div>
+        <p class="box-desc">
+          Defenses, storages, and army camps are symmetrically grouped around your wall art.
+        </p>
+      </div>
+
+      <!-- Export Actions -->
+      <div class="action-footer">
+        <button id="btnDownloadBlueprint" class="btn-primary">
+          <span class="btn-icon">📥</span> DOWNLOAD BLUEPRINT (PNG)
+        </button>
+        <button id="btnExportJSON" class="btn-secondary">
+          📋 EXPORT COORDINATES (TXT)
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="canvas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

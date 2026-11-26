@@ -1,0 +1,2797 @@
+{
+  "air-defense": {
+    "name": "Air Defense",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 4,
+        "count": 1
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 3
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "air-sweeper": {
+    "name": "Air Sweeper",
+    "category": "defenses",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 2
+      },
+      {
+        "townHallLevel": 10,
+        "count": 2
+      },
+      {
+        "townHallLevel": 11,
+        "count": 2
+      },
+      {
+        "townHallLevel": 12,
+        "count": 2
+      },
+      {
+        "townHallLevel": 13,
+        "count": 2
+      },
+      {
+        "townHallLevel": 14,
+        "count": 2
+      },
+      {
+        "townHallLevel": 15,
+        "count": 2
+      },
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 2
+      }
+    ]
+  },
+  "archer-tower": {
+    "name": "Archer Tower",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 1
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 3
+      },
+      {
+        "townHallLevel": 6,
+        "count": 3
+      },
+      {
+        "townHallLevel": 7,
+        "count": 4
+      },
+      {
+        "townHallLevel": 8,
+        "count": 5
+      },
+      {
+        "townHallLevel": 9,
+        "count": 6
+      },
+      {
+        "townHallLevel": 10,
+        "count": 7
+      },
+      {
+        "townHallLevel": 11,
+        "count": 8
+      },
+      {
+        "townHallLevel": 12,
+        "count": 8
+      },
+      {
+        "townHallLevel": 13,
+        "count": 8
+      },
+      {
+        "townHallLevel": 14,
+        "count": 8
+      },
+      {
+        "townHallLevel": 15,
+        "count": 8
+      },
+      {
+        "townHallLevel": 16,
+        "count": 8,
+        "countAfterMerges": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 9,
+        "countAfterMerges": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 9,
+        "countAfterMerges": 2
+      }
+    ]
+  },
+  "bomb-tower": {
+    "name": "Bomb Tower",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 2
+      },
+      {
+        "townHallLevel": 11,
+        "count": 2
+      },
+      {
+        "townHallLevel": 12,
+        "count": 2
+      },
+      {
+        "townHallLevel": 13,
+        "count": 2
+      },
+      {
+        "townHallLevel": 14,
+        "count": 2
+      },
+      {
+        "townHallLevel": 15,
+        "count": 2
+      },
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 2
+      }
+    ]
+  },
+  "builders-hut": {
+    "name": "Builder's Hut",
+    "category": "defenses",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 5
+      },
+      {
+        "townHallLevel": 2,
+        "count": 5
+      },
+      {
+        "townHallLevel": 3,
+        "count": 5
+      },
+      {
+        "townHallLevel": 4,
+        "count": 5
+      },
+      {
+        "townHallLevel": 5,
+        "count": 5
+      },
+      {
+        "townHallLevel": 6,
+        "count": 5
+      },
+      {
+        "townHallLevel": 7,
+        "count": 5
+      },
+      {
+        "townHallLevel": 8,
+        "count": 5
+      },
+      {
+        "townHallLevel": 9,
+        "count": 5
+      },
+      {
+        "townHallLevel": 10,
+        "count": 5
+      },
+      {
+        "townHallLevel": 11,
+        "count": 5
+      },
+      {
+        "townHallLevel": 12,
+        "count": 5
+      },
+      {
+        "townHallLevel": 13,
+        "count": 5
+      },
+      {
+        "townHallLevel": 14,
+        "count": 5
+      },
+      {
+        "townHallLevel": 15,
+        "count": 5
+      },
+      {
+        "townHallLevel": 16,
+        "count": 5
+      },
+      {
+        "townHallLevel": 17,
+        "count": 5
+      },
+      {
+        "townHallLevel": 18,
+        "count": 5
+      }
+    ]
+  },
+  "cannon": {
+    "name": "Cannon",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 2
+      },
+      {
+        "townHallLevel": 2,
+        "count": 2
+      },
+      {
+        "townHallLevel": 3,
+        "count": 2
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 3
+      },
+      {
+        "townHallLevel": 6,
+        "count": 3
+      },
+      {
+        "townHallLevel": 7,
+        "count": 5
+      },
+      {
+        "townHallLevel": 8,
+        "count": 5
+      },
+      {
+        "townHallLevel": 9,
+        "count": 5
+      },
+      {
+        "townHallLevel": 10,
+        "count": 6
+      },
+      {
+        "townHallLevel": 11,
+        "count": 7
+      },
+      {
+        "townHallLevel": 12,
+        "count": 7
+      },
+      {
+        "townHallLevel": 13,
+        "count": 7
+      },
+      {
+        "townHallLevel": 14,
+        "count": 7
+      },
+      {
+        "townHallLevel": 15,
+        "count": 7
+      },
+      {
+        "townHallLevel": 16,
+        "count": 7,
+        "countAfterMerges": 3
+      },
+      {
+        "townHallLevel": 17,
+        "count": 7,
+        "countAfterMerges": 0
+      },
+      {
+        "townHallLevel": 18,
+        "count": 7,
+        "countAfterMerges": 0
+      }
+    ]
+  },
+  "eagle-artillery": {
+    "name": "Eagle Artillery",
+    "category": "defenses",
+    "size": "4x4",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 0
+      },
+      {
+        "townHallLevel": 18,
+        "count": 0
+      }
+    ]
+  },
+  "hidden-tesla": {
+    "name": "Hidden Tesla",
+    "category": "defenses",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 5
+      },
+      {
+        "townHallLevel": 13,
+        "count": 5
+      },
+      {
+        "townHallLevel": 14,
+        "count": 5
+      },
+      {
+        "townHallLevel": 15,
+        "count": 5
+      },
+      {
+        "townHallLevel": 16,
+        "count": 5
+      },
+      {
+        "townHallLevel": 17,
+        "count": 5
+      },
+      {
+        "townHallLevel": 18,
+        "count": 5
+      }
+    ]
+  },
+  "inferno-tower": {
+    "name": "Inferno Tower",
+    "category": "defenses",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 10,
+        "count": 2
+      },
+      {
+        "townHallLevel": 11,
+        "count": 2
+      },
+      {
+        "townHallLevel": 12,
+        "count": 3
+      },
+      {
+        "townHallLevel": 13,
+        "count": 3
+      },
+      {
+        "townHallLevel": 14,
+        "count": 3
+      },
+      {
+        "townHallLevel": 15,
+        "count": 3
+      },
+      {
+        "townHallLevel": 16,
+        "count": 3
+      },
+      {
+        "townHallLevel": 17,
+        "count": 3
+      },
+      {
+        "townHallLevel": 18,
+        "count": 3
+      }
+    ]
+  },
+  "monolith": {
+    "name": "Monolith",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "mortar": {
+    "name": "Mortar",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 3,
+        "count": 1
+      },
+      {
+        "townHallLevel": 4,
+        "count": 1
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 3
+      },
+      {
+        "townHallLevel": 8,
+        "count": 4
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "multi-archer-tower": {
+    "name": "Multi-Archer Tower",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 3
+      },
+      {
+        "townHallLevel": 18,
+        "count": 3
+      }
+    ]
+  },
+  "ricochet-cannon": {
+    "name": "Ricochet Cannon",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 3
+      },
+      {
+        "townHallLevel": 18,
+        "count": 3
+      }
+    ]
+  },
+  "scattershot": {
+    "name": "Scattershot",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 13,
+        "count": 2
+      },
+      {
+        "townHallLevel": 14,
+        "count": 2
+      },
+      {
+        "townHallLevel": 15,
+        "count": 2
+      },
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 2
+      }
+    ]
+  },
+  "spell-tower": {
+    "name": "Spell Tower",
+    "category": "defenses",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 15,
+        "count": 2
+      },
+      {
+        "townHallLevel": 16,
+        "count": 2
+      },
+      {
+        "townHallLevel": 17,
+        "count": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 2
+      }
+    ]
+  },
+  "wizard-tower": {
+    "name": "Wizard Tower",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 5
+      },
+      {
+        "townHallLevel": 12,
+        "count": 5
+      },
+      {
+        "townHallLevel": 13,
+        "count": 5
+      },
+      {
+        "townHallLevel": 14,
+        "count": 5
+      },
+      {
+        "townHallLevel": 15,
+        "count": 5
+      },
+      {
+        "townHallLevel": 16,
+        "count": 5
+      },
+      {
+        "townHallLevel": 17,
+        "count": 5
+      },
+      {
+        "townHallLevel": 18,
+        "count": 6,
+        "countAfterMerges": 2
+      }
+    ]
+  },
+  "x-bow": {
+    "name": "X-Bow",
+    "category": "defenses",
+    "size": "4x4",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 9,
+        "count": 2
+      },
+      {
+        "townHallLevel": 10,
+        "count": 3
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "firespitter": {
+    "name": "Firespitter",
+    "category": "defenses",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 17,
+        "count": 2
+      },
+      {
+        "townHallLevel": 18,
+        "count": 2
+      }
+    ]
+  },
+  "army-camp": {
+    "name": "Army Camp",
+    "category": "army-buildings",
+    "size": "4x4",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 2
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 3
+      },
+      {
+        "townHallLevel": 6,
+        "count": 3
+      },
+      {
+        "townHallLevel": 7,
+        "count": 4
+      },
+      {
+        "townHallLevel": 8,
+        "count": 4
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "barracks": {
+    "name": "Barracks",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 1
+      },
+      {
+        "townHallLevel": 4,
+        "count": 1
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "blacksmith": {
+    "name": "Blacksmith",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "dark-barracks": {
+    "name": "Dark Barracks",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "dark-spell-factory": {
+    "name": "Dark Spell Factory",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "laboratory": {
+    "name": "Laboratory",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 1
+      },
+      {
+        "townHallLevel": 4,
+        "count": 1
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "pet-house": {
+    "name": "Pet House",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 0
+      },
+      {
+        "townHallLevel": 9,
+        "count": 0
+      },
+      {
+        "townHallLevel": 10,
+        "count": 0
+      },
+      {
+        "townHallLevel": 11,
+        "count": 0
+      },
+      {
+        "townHallLevel": 12,
+        "count": 0
+      },
+      {
+        "townHallLevel": 13,
+        "count": 0
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "spell-factory": {
+    "name": "Spell Factory",
+    "category": "army-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "workshop": {
+    "name": "Workshop",
+    "category": "army-buildings",
+    "size": "4x4",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 0
+      },
+      {
+        "townHallLevel": 9,
+        "count": 0
+      },
+      {
+        "townHallLevel": 10,
+        "count": 0
+      },
+      {
+        "townHallLevel": 11,
+        "count": 0
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "clan-castle": {
+    "name": "Clan Castle",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 1
+      },
+      {
+        "townHallLevel": 4,
+        "count": 1
+      },
+      {
+        "townHallLevel": 5,
+        "count": 1
+      },
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "dark-elixir-drill": {
+    "name": "Dark Elixir Drill",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 2
+      },
+      {
+        "townHallLevel": 9,
+        "count": 3
+      },
+      {
+        "townHallLevel": 10,
+        "count": 3
+      },
+      {
+        "townHallLevel": 11,
+        "count": 3
+      },
+      {
+        "townHallLevel": 12,
+        "count": 3
+      },
+      {
+        "townHallLevel": 13,
+        "count": 3
+      },
+      {
+        "townHallLevel": 14,
+        "count": 3
+      },
+      {
+        "townHallLevel": 15,
+        "count": 3
+      },
+      {
+        "townHallLevel": 16,
+        "count": 3
+      },
+      {
+        "townHallLevel": 17,
+        "count": 3
+      },
+      {
+        "townHallLevel": 18,
+        "count": 3
+      }
+    ]
+  },
+  "dark-elixir-storage": {
+    "name": "Dark Elixir Storage",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 1
+      },
+      {
+        "townHallLevel": 9,
+        "count": 1
+      },
+      {
+        "townHallLevel": 10,
+        "count": 1
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "elixir-collector": {
+    "name": "Elixir Collector",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 2
+      },
+      {
+        "townHallLevel": 3,
+        "count": 3
+      },
+      {
+        "townHallLevel": 4,
+        "count": 4
+      },
+      {
+        "townHallLevel": 5,
+        "count": 5
+      },
+      {
+        "townHallLevel": 6,
+        "count": 6
+      },
+      {
+        "townHallLevel": 7,
+        "count": 6
+      },
+      {
+        "townHallLevel": 8,
+        "count": 6
+      },
+      {
+        "townHallLevel": 9,
+        "count": 7
+      },
+      {
+        "townHallLevel": 10,
+        "count": 7
+      },
+      {
+        "townHallLevel": 11,
+        "count": 7
+      },
+      {
+        "townHallLevel": 12,
+        "count": 7
+      },
+      {
+        "townHallLevel": 13,
+        "count": 7
+      },
+      {
+        "townHallLevel": 14,
+        "count": 7
+      },
+      {
+        "townHallLevel": 15,
+        "count": 7
+      },
+      {
+        "townHallLevel": 16,
+        "count": 7
+      },
+      {
+        "townHallLevel": 17,
+        "count": 7
+      },
+      {
+        "townHallLevel": 18,
+        "count": 7
+      }
+    ]
+  },
+  "elixir-storage": {
+    "name": "Elixir Storage",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 2
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 2
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "gold-mine": {
+    "name": "Gold Mine",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 2
+      },
+      {
+        "townHallLevel": 3,
+        "count": 3
+      },
+      {
+        "townHallLevel": 4,
+        "count": 4
+      },
+      {
+        "townHallLevel": 5,
+        "count": 5
+      },
+      {
+        "townHallLevel": 6,
+        "count": 6
+      },
+      {
+        "townHallLevel": 7,
+        "count": 6
+      },
+      {
+        "townHallLevel": 8,
+        "count": 6
+      },
+      {
+        "townHallLevel": 9,
+        "count": 7
+      },
+      {
+        "townHallLevel": 10,
+        "count": 7
+      },
+      {
+        "townHallLevel": 11,
+        "count": 7
+      },
+      {
+        "townHallLevel": 12,
+        "count": 7
+      },
+      {
+        "townHallLevel": 13,
+        "count": 7
+      },
+      {
+        "townHallLevel": 14,
+        "count": 7
+      },
+      {
+        "townHallLevel": 15,
+        "count": 7
+      },
+      {
+        "townHallLevel": 16,
+        "count": 7
+      },
+      {
+        "townHallLevel": 17,
+        "count": 7
+      },
+      {
+        "townHallLevel": 18,
+        "count": 7
+      }
+    ]
+  },
+  "gold-storage": {
+    "name": "Gold Storage",
+    "category": "resource-buildings",
+    "size": "3x3",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 1
+      },
+      {
+        "townHallLevel": 2,
+        "count": 1
+      },
+      {
+        "townHallLevel": 3,
+        "count": 2
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 2
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 4
+      },
+      {
+        "townHallLevel": 11,
+        "count": 4
+      },
+      {
+        "townHallLevel": 12,
+        "count": 4
+      },
+      {
+        "townHallLevel": 13,
+        "count": 4
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "air-bomb": {
+    "name": "Air Bomb",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 2
+      },
+      {
+        "townHallLevel": 6,
+        "count": 2
+      },
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 4
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 5
+      },
+      {
+        "townHallLevel": 11,
+        "count": 5
+      },
+      {
+        "townHallLevel": 12,
+        "count": 6
+      },
+      {
+        "townHallLevel": 13,
+        "count": 6
+      },
+      {
+        "townHallLevel": 14,
+        "count": 7
+      },
+      {
+        "townHallLevel": 15,
+        "count": 7
+      },
+      {
+        "townHallLevel": 16,
+        "count": 7
+      },
+      {
+        "townHallLevel": 17,
+        "count": 7
+      },
+      {
+        "townHallLevel": 18,
+        "count": 8
+      }
+    ]
+  },
+  "bomb": {
+    "name": "Bomb",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 2
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 4
+      },
+      {
+        "townHallLevel": 6,
+        "count": 4
+      },
+      {
+        "townHallLevel": 7,
+        "count": 6
+      },
+      {
+        "townHallLevel": 8,
+        "count": 6
+      },
+      {
+        "townHallLevel": 9,
+        "count": 6
+      },
+      {
+        "townHallLevel": 10,
+        "count": 6
+      },
+      {
+        "townHallLevel": 11,
+        "count": 6
+      },
+      {
+        "townHallLevel": 12,
+        "count": 6
+      },
+      {
+        "townHallLevel": 13,
+        "count": 7
+      },
+      {
+        "townHallLevel": 14,
+        "count": 8
+      },
+      {
+        "townHallLevel": 15,
+        "count": 8
+      },
+      {
+        "townHallLevel": 16,
+        "count": 8
+      },
+      {
+        "townHallLevel": 17,
+        "count": 8
+      },
+      {
+        "townHallLevel": 18,
+        "count": 8
+      }
+    ]
+  },
+  "giant-bomb": {
+    "name": "Giant Bomb",
+    "category": "traps",
+    "size": "2x2",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 1
+      },
+      {
+        "townHallLevel": 7,
+        "count": 2
+      },
+      {
+        "townHallLevel": 8,
+        "count": 3
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 5
+      },
+      {
+        "townHallLevel": 11,
+        "count": 5
+      },
+      {
+        "townHallLevel": 12,
+        "count": 6
+      },
+      {
+        "townHallLevel": 13,
+        "count": 6
+      },
+      {
+        "townHallLevel": 14,
+        "count": 7
+      },
+      {
+        "townHallLevel": 15,
+        "count": 7
+      },
+      {
+        "townHallLevel": 16,
+        "count": 7
+      },
+      {
+        "townHallLevel": 17,
+        "count": 8
+      },
+      {
+        "townHallLevel": 18,
+        "count": 8
+      }
+    ]
+  },
+  "seeking-air-mine": {
+    "name": "Seeking Air Mine",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 1
+      },
+      {
+        "townHallLevel": 8,
+        "count": 2
+      },
+      {
+        "townHallLevel": 9,
+        "count": 4
+      },
+      {
+        "townHallLevel": 10,
+        "count": 5
+      },
+      {
+        "townHallLevel": 11,
+        "count": 5
+      },
+      {
+        "townHallLevel": 12,
+        "count": 6
+      },
+      {
+        "townHallLevel": 13,
+        "count": 7
+      },
+      {
+        "townHallLevel": 14,
+        "count": 8
+      },
+      {
+        "townHallLevel": 15,
+        "count": 8
+      },
+      {
+        "townHallLevel": 16,
+        "count": 8
+      },
+      {
+        "townHallLevel": 17,
+        "count": 9
+      },
+      {
+        "townHallLevel": 18,
+        "count": 9
+      }
+    ]
+  },
+  "skeleton-trap": {
+    "name": "Skeleton Trap",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 2
+      },
+      {
+        "townHallLevel": 9,
+        "count": 2
+      },
+      {
+        "townHallLevel": 10,
+        "count": 3
+      },
+      {
+        "townHallLevel": 11,
+        "count": 3
+      },
+      {
+        "townHallLevel": 12,
+        "count": 3
+      },
+      {
+        "townHallLevel": 13,
+        "count": 3
+      },
+      {
+        "townHallLevel": 14,
+        "count": 4
+      },
+      {
+        "townHallLevel": 15,
+        "count": 4
+      },
+      {
+        "townHallLevel": 16,
+        "count": 4
+      },
+      {
+        "townHallLevel": 17,
+        "count": 4
+      },
+      {
+        "townHallLevel": 18,
+        "count": 4
+      }
+    ]
+  },
+  "spring-trap": {
+    "name": "Spring Trap",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 2
+      },
+      {
+        "townHallLevel": 5,
+        "count": 2
+      },
+      {
+        "townHallLevel": 6,
+        "count": 4
+      },
+      {
+        "townHallLevel": 7,
+        "count": 4
+      },
+      {
+        "townHallLevel": 8,
+        "count": 6
+      },
+      {
+        "townHallLevel": 9,
+        "count": 6
+      },
+      {
+        "townHallLevel": 10,
+        "count": 6
+      },
+      {
+        "townHallLevel": 11,
+        "count": 6
+      },
+      {
+        "townHallLevel": 12,
+        "count": 8
+      },
+      {
+        "townHallLevel": 13,
+        "count": 9
+      },
+      {
+        "townHallLevel": 14,
+        "count": 9
+      },
+      {
+        "townHallLevel": 15,
+        "count": 9
+      },
+      {
+        "townHallLevel": 16,
+        "count": 9
+      },
+      {
+        "townHallLevel": 17,
+        "count": 9
+      },
+      {
+        "townHallLevel": 18,
+        "count": 9
+      }
+    ]
+  },
+  "tornado-trap": {
+    "name": "Tornado Trap",
+    "category": "traps",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 0
+      },
+      {
+        "townHallLevel": 3,
+        "count": 0
+      },
+      {
+        "townHallLevel": 4,
+        "count": 0
+      },
+      {
+        "townHallLevel": 5,
+        "count": 0
+      },
+      {
+        "townHallLevel": 6,
+        "count": 0
+      },
+      {
+        "townHallLevel": 7,
+        "count": 0
+      },
+      {
+        "townHallLevel": 8,
+        "count": 0
+      },
+      {
+        "townHallLevel": 9,
+        "count": 0
+      },
+      {
+        "townHallLevel": 10,
+        "count": 0
+      },
+      {
+        "townHallLevel": 11,
+        "count": 1
+      },
+      {
+        "townHallLevel": 12,
+        "count": 1
+      },
+      {
+        "townHallLevel": 13,
+        "count": 1
+      },
+      {
+        "townHallLevel": 14,
+        "count": 1
+      },
+      {
+        "townHallLevel": 15,
+        "count": 1
+      },
+      {
+        "townHallLevel": 16,
+        "count": 1
+      },
+      {
+        "townHallLevel": 17,
+        "count": 1
+      },
+      {
+        "townHallLevel": 18,
+        "count": 1
+      }
+    ]
+  },
+  "barbarian-king": {
+    "name": "Barbarian King",
+    "category": "heroes",
+    "size": null,
+    "availablePerTownHall": []
+  },
+  "archer-queen": {
+    "name": "Archer Queen",
+    "category": "heroes",
+    "size": null,
+    "availablePerTownHall": []
+  },
+  "grand-warden": {
+    "name": "Grand Warden",
+    "category": "heroes",
+    "size": null,
+    "availablePerTownHall": []
+  },
+  "royal-champion": {
+    "name": "Royal Champion",
+    "category": "heroes",
+    "size": null,
+    "availablePerTownHall": []
+  },
+  "minion-prince": {
+    "name": "Minion Prince",
+    "category": "heroes",
+    "size": null,
+    "availablePerTownHall": []
+  },
+  "wall": {
+    "name": "Wall",
+    "category": "walls",
+    "size": "1x1",
+    "availablePerTownHall": [
+      {
+        "townHallLevel": 1,
+        "count": 0
+      },
+      {
+        "townHallLevel": 2,
+        "count": 25
+      },
+      {
+        "townHallLevel": 3,
+        "count": 50
+      },
+      {
+        "townHallLevel": 4,
+        "count": 75
+      },
+      {
+        "townHallLevel": 5,
+        "count": 100
+      },
+      {
+        "townHallLevel": 6,
+        "count": 125
+      },
+      {
+        "townHallLevel": 7,
+        "count": 175
+      },
+      {
+        "townHallLevel": 8,
+        "count": 225
+      },
+      {
+        "townHallLevel": 9,
+        "count": 250
+      },
+      {
+        "townHallLevel": 10,
+        "count": 275
+      },
+      {
+        "townHallLevel": 11,
+        "count": 300
+      },
+      {
+        "townHallLevel": 12,
+        "count": 300
+      },
+      {
+        "townHallLevel": 13,
+        "count": 300
+      },
+      {
+        "townHallLevel": 14,
+        "count": 325
+      },
+      {
+        "townHallLevel": 15,
+        "count": 325
+      },
+      {
+        "townHallLevel": 16,
+        "count": 325
+      },
+      {
+        "townHallLevel": 17,
+        "count": 325
+      },
+      {
+        "townHallLevel": 18,
+        "count": 325
+      }
+    ]
+  }
+}
